@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-core
+streamlit
+python-dotenv
+pydantic
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+beautifulsoup4
